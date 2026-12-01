@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito · Grano & Tueste</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Grano <em>&amp;</em> Tueste</span>
+      </a>
+      <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="carrito.html" class="menu__carrito" aria-current="page">Carrito <span class="contador-carrito">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <h1>Tu carrito</h1>
+        <p>Envío gratis a partir de 30 €.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <!-- JavaScript dibuja aquí el contenido del carrito -->
+      <div class="contenedor" id="zona-carrito"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 Grano &amp; Tueste · Tienda de demostración: no se realizan ventas reales.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

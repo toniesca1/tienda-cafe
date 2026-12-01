@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Esto le dice al navegador que es un documento HTML moderno -->
+<html lang="es">
+<head>
+  <!-- <head> contiene información SOBRE la página; no se ve directamente -->
+  <meta charset="UTF-8">
+  <!-- Hace que la web se adapte al ancho del móvil -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grano & Tueste: café de especialidad tostado cada semana.">
+  <title>Grano & Tueste · Café de especialidad</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- <body> es todo lo que se ve en pantalla -->
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Grano <em>&amp;</em> Tueste</span>
+      </a>
+      <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="carrito.html" class="menu__carrito">Carrito <span class="contador-carrito">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección principal o "hero": lo primero que ve el visitante -->
+    <section class="hero">
+      <div class="contenedor">
+        <div class="hero__contenido">
+          <p class="etiqueta">Tostado cada lunes en pequeños lotes</p>
+          <h1>Café de especialidad, recién tostado y en tu casa.</h1>
+          <p class="hero__texto">Seleccionamos granos de pequeñas fincas, los tostamos con mimo y te los enviamos en menos de 72 horas.</p>
+          <div class="hero__botones">
+            <a href="tienda.html" class="boton">Ver cafés</a>
+            <a href="nosotros.html" class="boton boton--claro">Nuestra historia</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2>Los favoritos de la casa</h2>
+        <p class="seccion__intro">Tres cafés que nunca fallan.</p>
+        <!-- Esta rejilla está vacía: la rellena JavaScript con los productos -->
+        <div class="rejilla-productos" id="destacados"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--crema">
+      <div class="contenedor ventajas">
+        <article>
+          <span class="ventajas__icono" aria-hidden="true">🌱</span>
+          <h3>Origen directo</h3>
+          <p>Compramos a productores que conocemos y pagamos un precio justo.</p>
+        </article>
+        <article>
+          <span class="ventajas__icono" aria-hidden="true">🔥</span>
+          <h3>Tueste semanal</h3>
+          <p>Nada de café que lleve meses en una estantería.</p>
+        </article>
+        <article>
+          <span class="ventajas__icono" aria-hidden="true">📦</span>
+          <h3>Envío gratis</h3>
+          <p>En pedidos de más de 30 €. A la península en 24-72 h.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 Grano &amp; Tueste · Tienda de demostración: no se realizan ventas reales.</p>
+    </div>
+  </footer>
+
+  <!-- Los scripts van al final para que el HTML ya exista cuando se ejecuten -->
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

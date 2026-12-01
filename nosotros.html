@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quiénes somos y cómo contactar con Grano & Tueste.">
+  <title>Nosotros · Grano & Tueste</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Grano <em>&amp;</em> Tueste</span>
+      </a>
+      <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="nosotros.html" aria-current="page">Nosotros</a>
+        <a href="carrito.html" class="menu__carrito">Carrito <span class="contador-carrito">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <h1>Nuestra historia</h1>
+        <p>Un tostador pequeño con una obsesión grande.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2>Del grano a tu taza</h2>
+          <p>Grano &amp; Tueste nació en una cocina, con una sartén y muchas ganas de entender por qué el café de la cafetería de la esquina sabía tan distinto al de casa.</p>
+          <p>Hoy tostamos cada lunes en lotes de 5 kg, trabajamos directamente con productores de Etiopía, Colombia, Brasil, Guatemala y Kenia, y enviamos el café para que lo disfrutes en su mejor momento.</p>
+          <p><a href="tienda.html" class="boton">Descubre los cafés</a></p>
+        </div>
+
+        <div>
+          <h2>Escríbenos</h2>
+          <form class="formulario" id="form-contacto">
+            <label>Nombre <input name="nombre" required autocomplete="name"></label>
+            <label>Email <input name="email" type="email" required autocomplete="email"></label>
+            <label>Mensaje <textarea name="mensaje" rows="5" required></textarea></label>
+            <button class="boton" type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 Grano &amp; Tueste · Tienda de demostración: no se realizan ventas reales.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
